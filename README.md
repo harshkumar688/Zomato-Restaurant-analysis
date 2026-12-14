@@ -1,66 +1,36 @@
+# Zomato Restaurant & Delivery Market Analysis
 
-🍽️ **Project Name: Zomato Restaurants Analysis Dashboard**
-### 🚀 **Project Overview**
+An interactive Power BI analytics dashboard analyzing Zomato's restaurant ecosystem across India, uncovering insights into customer ratings, online delivery adoption, table booking availability, and cuisine performance.
 
-This Power BI dashboard analyzes Zomato’s restaurant data across multiple cities in India to extract meaningful insights about customer preferences, service availability, and restaurant performance. The goal is to help stakeholders make data-driven decisions regarding online food delivery, table bookings, and popular cuisines.
-### 🔍 **Key Business Insights**
+![Zomato Restaurant Analysis Dashboard](Zomato%20Restaurant%20Analysis.png)
 
-✅ **Restaurant Data Overview**
+## Project Overview
 
-* Total Restaurants Analyzed: **8,652**
-* Cities Covered: **43**
-* Average Customer Rating: **2.77 stars**
-* Total Votes Received: **1 Million+**
-* Country Analyzed: **India**
+This project examines **8,652 restaurants** across **43 cities** in India to help stakeholders make data-driven decisions around food delivery operations, reservation services, and cuisine engagement.
 
-✅ **Top City Insights**
+## Key Business Insights
 
-* **New Delhi** has the highest number of restaurants.
-* Other key cities: **Gurgaon**, **Noida**, **Faridabad**, **Ghaziabad**
-* Visual map pinpoints cities with dense restaurant presence.
+- **Market Scale**: 8,652 restaurants analyzed across 43 Indian cities, with **1M+ customer votes** and an average rating of **2.77 stars**.
+- **Top Cities**: **New Delhi** leads in restaurant density, followed by **Gurgaon**, **Noida**, **Faridabad**, and **Ghaziabad**.
+- **Online Delivery**: **72%** of restaurants (6.23K) offer online delivery, while **28%** (2.42K) do not.
+- **Table Booking**: **87%** of restaurants (7.54K) provide table reservation options, while **13%** (1.11K) do not.
+- **Cuisine Performance**: Breakdown of restaurants, total ratings, and total votes by cuisine to highlight high-engagement categories.
 
-✅ **Service-Based Analysis**
+## Repository Contents
 
-* **Online Delivery**:
-  * 72% restaurants **offer online delivery** (6.23K)
-  * 28% **do not** (2.42K)
-    
-* **Table Booking**:
-  * 87% provide **table reservation options** (7.54K)
-  * 13% **do not offer bookings** (1.11K)
+- `zomato.pbit` — Power BI Template containing the data model, DAX measures, and interactive report pages.
+- `Zomato Restaurant Analysis.png` — High-resolution preview of the completed dashboard.
+- `docs/PROJECT_DOCUMENTATION.md` — Detailed documentation of the dashboard architecture, DAX measures, and usage instructions.
 
-✅ **Cuisine & Ratings Analysis**
+## Getting Started
 
-* Visualized comparison of cuisines based on:
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/harshkumar688/Zomato-Restaurant-analysis.git
+   ```
+2. Open `zomato.pbit` in **Power BI Desktop**.
+3. Connect or refresh the underlying dataset when prompted, then explore the interactive slicers for **Country** and **City**.
 
-  * Number of restaurants per cuisine
-  * Total customer ratings
-  * Total customer votes
-* Helps identify high-engagement cuisines.
+## License
 
----
-
-### 📊 **Dashboard Features & Techniques**
-
-🔹 Slicers for Country and City selection
-🔹 Interactive map for geographic restaurant locations
-🔹 Custom DAX Measures for:
-
-* Count of Restaurants
-* Average Ratings
-* Sum of Votes
-  🔹 Pie charts and bar graphs for service segmentation
-  🔹 Vertical bar chart to analyze cuisine performance
-
-### 🛠️ **Skills & Tools Used**
-
-* **Power BI**: Data modeling, dashboard design, DAX
-* **Data Cleaning**: Preprocessing large datasets for better accuracy
-* **Data Visualization**: Presenting insights in a clean, user-friendly layout
-* **Analytical Thinking**: Drawing actionable insights from raw data
-
-https://github.com/MALLAYYA25/Zomato-Restaurant-analysis/blob/main/Zomato%20Restaurant%20Analysis.png
-
-#PowerBI #DataAnalytics #ZomatoAnalysis #BusinessIntelligence #DashboardDesign #DataVisualization #FoodTech #IndiaRestaurants #DAX`
-
-
+This project is licensed under the [MIT License](LICENSE).
